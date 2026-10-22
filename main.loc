@@ -1,0 +1,20 @@
+--' Rust implementation of the screen module
+module screen-rust (*)
+
+import screen
+import bio-rust
+
+record Rust => ScreenRefs = "ScrRefs"
+record Rust => ScreenCounts = "ScrCounts"
+
+source Rust from "screen.rs"
+  ( "scr_refs" as screenRefs
+  , "scr_counts" as screenCountsWith
+  , "scr_merge" as mergeScreenCounts
+  , "scr_text" as screenText
+  )
+
+-- Takes `bioRustAnchor 0` so that bio-rust's types are compiled in.
+screenCountsWith :: Int -> ScreenRefs -> [FragHits] -> ScreenCounts
+
+screenCounts r hs = screenCountsWith (bioRustAnchor 0) r hs

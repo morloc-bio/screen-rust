@@ -1,0 +1,5 @@
+--' The screen test suite against screen-rust
+module test-screen-rust (test)
+
+import screen.test (test)
+import screen-rust
