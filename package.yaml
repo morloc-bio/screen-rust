@@ -1,8 +1,9 @@
 name: screen-rust
+library: bio
 version: 0.1.0
 homepage: null
 synopsis: "Rust implementation of screen"
-description: Read origin, biotype counts, gene body coverage and transcript integrity (TIN) as mergeable summaries over a mapper's placements, with RSeQC- and nf-core-shaped reports.
+description: Implements screen in Rust. FastQ Screen-style counts of fragments placed on each of several reference libraries (contaminants, rRNA), from placements against a combined index, with the FastQ Screen report.
 category: bioinformatics
 license: MIT
 author: "Zebulun Arendsee"

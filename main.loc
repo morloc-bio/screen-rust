@@ -1,8 +1,8 @@
 --' Rust implementation of the screen module
 module screen-rust (*)
 
-import screen
-import bio-rust
+import bio/screen
+import bio/bio-rust
 
 record Rust => ScreenRefs = "ScrRefs"
 record Rust => ScreenCounts = "ScrCounts"

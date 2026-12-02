@@ -103,7 +103,7 @@ pub fn scr_text(refs: &ScrRefs, c: &ScrCounts) -> String {
     use std::fmt::Write;
     let n = c.fragments;
     let pct = |x: i64| if n > 0 { 100.0 * x as f64 / n as f64 } else { 0.0 };
-    let mut s = String::from("#Fastq_screen version: bioscreen\t#Aligner: salmon\t#Reads in subset: ");
+    let mut s = String::from("#Fastq_screen version: screen\t#Aligner: salmon\t#Reads in subset: ");
     let _ = writeln!(s, "{}", n);
     s.push_str("Genome\t#Reads_processed\t#Unmapped\t%Unmapped\t#One_hit_one_genome\t%One_hit_one_genome\t#Multiple_hits_one_genome\t%Multiple_hits_one_genome\t#One_hit_multiple_genomes\t%One_hit_multiple_genomes\tMultiple_hits_multiple_genomes\t%Multiple_hits_multiple_genomes\n");
     let get = |v: &Vec<i64>, i: usize| v.get(i).copied().unwrap_or(0);
